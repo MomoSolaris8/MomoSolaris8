@@ -26,7 +26,6 @@
 ## 👨‍💻 About Me
 - 🔥 Building Agentic AI Infrastructure & Tooling Ecosystem (MCP)
 - 💻 Full-stack developer crafting high-performance industrial software
-- 🎓 BSc & MSc Computer Science @ LMU Munich
 - 🥋 Brazilian Jiu-Jitsu enthusiast| 🍣
 
 I value hands-on learning, teamwork, and continuous improvement, aiming to shape intelligent, future-ready architectures.
